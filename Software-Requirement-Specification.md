@@ -19,3 +19,7 @@ The captured suggestions would be collated and evaluated internally and may:
    - Invite more details OR
    - Be incorporated with or without additional changes OR
    - Be rejected with or without clarification/justification
+
+## Feature list
+
+The features are specified as MAY, MUST, MUST NOT, SHOULD, and SHOULD NOT that are to be interpreted as described in [RFC2119](https://tools.ietf.org/html/rfc2119). This is done to prioritize the feature list and to help carve out a protocol spec at a later stage.
