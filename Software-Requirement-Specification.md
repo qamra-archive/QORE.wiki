@@ -22,6 +22,17 @@ The captured suggestions would be collated and evaluated internally and may:
 ## Common Terminology
 
 * Item
+* Digitization
+
+## Juxtaposition of QORE in the archival workflow
+
+QORE (QAMRA Core) enables 2 broad category of functions:
+   - Post Digitization document processing.
+   - Access to digital artifacts of the archive.
+
+The digital assets/artifacts would reside in disparate storage systems. These could be a relational database like MySQL, a NoSQL Datastore like MongoDb, Graph Database like Neo4j OR an information Pod like the one suggested by the [Solid framework](https://solid.inrupt.com). QORE would abstract the storage system out and would form an access layer on top of it, enabling access to the storage system via a set of GraphQL endpoints (APIs).
+
+In short, QORE defines and implements various kinds of access to the data stores that house the archive.
 
 ## Functional Specifications
 
