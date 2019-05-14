@@ -10,7 +10,6 @@ There are several ways to suggest changes to this document that all follow the g
 
 1. Suggestion capture:
    
-   - Fork and edit this document and send us a Pull Request.
    - Create a [*New issue*](https://github.com/qamra-archive/QORE/issues)
 
 2. Suggestion evaluation:
@@ -20,6 +19,37 @@ The captured suggestions would be collated and evaluated internally and may:
    - Be incorporated with or without additional changes OR
    - Be rejected with or without clarification/justification
 
-## Feature list
+## Common Terminology
 
-The features are specified as MAY, MUST, MUST NOT, SHOULD, and SHOULD NOT that are to be interpreted as described in [RFC2119](https://tools.ietf.org/html/rfc2119). This is done to prioritize the feature list and to help carve out a protocol spec at a later stage.
+* Item
+
+## Functional Specifications
+
+The functional specifications (features) are classified as MAY, MUST, MUST NOT, SHOULD, and SHOULD NOT that are to be interpreted as described in [RFC2119](https://tools.ietf.org/html/rfc2119). This is done to prioritize the feature list and to help carve out a protocol spec at a later stage.
+
+* FEATURE-1A: Privacy
+Both, the archived item(s) and the metadata MUST respect the privacy applicable to the item(s) as defined in the policy document.
+
+* FEATURE-1B: Access Levels
+Every item, collection MUST fall under one or more of the [Access Levels](#access-levels) defined.
+
+* FEATURE-1C: Privilege Matrix
+Access to every item, collection would be restricted as per the various privileges available in the [Privilege Matrix](#privilege-matrix)
+
+## Access Levels
+The following access levels define the authorization required to access a digital item through the platform:
+
+### Open Access:
+
+The item, its metadata and other identifying information is available without any authentication requirement. Anonymous actors can interact with objects that have **Open Access** access level.
+
+### Semi-Open Access:
+
+The item, its metadata and/or other identifying information is unavailable to anonymous actors but is available to users who are identified by the system as per the [authentication system](#authentication) used by the platform.
+
+### Restricted Access:
+
+The item, its metadata and/or other identifying information is available only to authenticated actors with privileges required for the particular item. The various [privileges](#privilege-matrix) are outlines later in this document.
+
+## Privilege Matrix
+TODO: Add privilege matrix.
