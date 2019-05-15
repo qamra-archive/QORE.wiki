@@ -64,3 +64,4 @@ The item, its metadata and/or other identifying information is available only to
 
 ## Privilege Matrix
 TODO: Add privilege matrix.
+Please visit [this document](https://docs.google.com/document/d/1yJ02yTzbZe87gPlC_gu9vL37NefVfHJM5vKQwrp5sEc/edit?usp=sharing) and share your views.
