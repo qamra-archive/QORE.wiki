@@ -21,8 +21,8 @@ The captured suggestions would be collated and evaluated internally and may:
 
 ## Common Terminology
 
-* Item
-* Digitization
+Please refer this link for the ubiquitous language used in this document and the project:
+[Archival Guide#Essential Terminology](https://qamra.gitbook.io/archival-guide/basic-concepts/essential-terminology)
 
 ## Juxtaposition of QORE in the archival workflow
 
