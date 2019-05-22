@@ -43,6 +43,15 @@ A storage and cataloging system is used for digital document processing, finding
 
 This system would provide the back-end for the archive's holdings. All these expose an API that would then be used to build a user-facing application on top of it.
 
+Here is a list of possible choices from the ecosystem of archival software:
+
+* DSpace (https://www.dspace.org)
+* Islandora (https://Islandora.ca)
+* Samvera (https://samvera.org)
+* Hydrax (https://hyr.ax)
+* CollectiveAccess (https://collectiveaccess.org)
+
+
 ## Functional Specifications
 
 The functional specifications (features) are classified as MAY, MUST, MUST NOT, SHOULD, and SHOULD NOT that are to be interpreted as described in [RFC2119](https://tools.ietf.org/html/rfc2119). This is done to prioritize the feature list and to help carve out a protocol spec at a later stage.
