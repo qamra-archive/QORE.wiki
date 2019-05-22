@@ -26,13 +26,22 @@ Please refer this link for the ubiquitous language used in this document and the
 
 ## Juxtaposition of QORE in the archival workflow
 
-QORE (QAMRA Core) enables 2 broad category of functions:
+There are 2 alternative paths that can be taken:
+
+### Approach 1:
+A stand-alone, in-house system that builds everything from ground-up.  
+QORE (QAMRA Core) enables 2 broad categories of functions:
    - Post Digitization document processing.
    - Access to digital artifacts of the archive.
 
 The digital assets/artifacts would reside in disparate storage systems. These could be a relational database like MySQL, a NoSQL Datastore like MongoDb, Graph Database like Neo4j OR an information Pod like the one suggested by the [Solid framework](https://solid.inrupt.com). QORE would abstract the storage system out and would form an access layer on top of it, enabling access to the storage system via a set of GraphQL endpoints (APIs).
 
 In short, QORE defines and implements various kinds of access to the data stores that house the archive.
+
+### Approach 2:
+A storage and cataloging system is used for digital document processing, finding aid design, administrative access to the archive's holdings. Several such software are available in the open source eco-system. [Ashley Blewer](https://ashleyblewer.com/) has documented [several such systems](https://docs.google.com/spreadsheets/d/1cXOug3qM0pNNeD_wssiVEv9c0W1Y5I1VDTnSPTk7fb4/edit#gid=0) and broken them down with respect to features.
+
+This system would provide the back-end for the archive's holdings. All these expose an API that would then be used to build a user-facing application on top of it.
 
 ## Functional Specifications
 
@@ -64,4 +73,4 @@ The item, its metadata and/or other identifying information is available only to
 
 ## Privilege Matrix
 TODO: Add privilege matrix.
-Please visit [this document](https://docs.google.com/document/d/1yJ02yTzbZe87gPlC_gu9vL37NefVfHJM5vKQwrp5sEc/edit?usp=sharing) and share your views. This issue talks tracks the progress: https://github.com/qamra-archive/QORE/issues/3
+Please visit [this document](https://docs.google.com/document/d/1yJ02yTzbZe87gPlC_gu9vL37NefVfHJM5vKQwrp5sEc/edit?usp=sharing) and share your views. This issue tracks the progress: https://github.com/qamra-archive/QORE/issues/3
