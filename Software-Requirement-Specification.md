@@ -83,3 +83,21 @@ The item, its metadata and/or other identifying information is available only to
 ## Privilege Matrix
 TODO: Add privilege matrix.
 Please visit [this document](https://docs.google.com/document/d/1yJ02yTzbZe87gPlC_gu9vL37NefVfHJM5vKQwrp5sEc/edit?usp=sharing) and share your views. This issue tracks the progress: https://github.com/qamra-archive/QORE/issues/3
+
+## Application Boundaries And Core Interfaces
+
+The major application components are:
+1. Digital Items Store (DIS):
+
+Stores the digitized copies of the archive's holdings.
+2. Metadata Store (MDS):
+
+A store for the metadata associated with the archive's holdings. These could be items that have been digitized or items that do not have a digital copy.
+3. QAMRA Core Application (QORE):
+
+This application does 2 important tasks - a) Stitch together the DIS and MDS, referred to together as **Archive**, b) Expose the access controlled **Archive** via a set of GraphQL based APIs for CRUD on DIS/MDS and admin related tasks.
+4. Storytelling Front-end Application (Anansi):
+
+The front-end application that consumes **QORE** APIs and enables storytelling using the holdings of the archive.
+
+![Diagram describing core interfaces in the application.](https://github.com/qamra-archive/QORE/blob/master/QORE-Interfaces.svg)
